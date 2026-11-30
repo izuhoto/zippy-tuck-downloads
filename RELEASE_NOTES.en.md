@@ -1,3 +1,15 @@
+# ZippyTuck v1.0.8 2026-11-30
+
+ZippyTuck v1.0.8 makes choosing windows and arranging them on the grid much easier.
+You can open window selection together with a move session from a dedicated shortcut, filter by typing, and pick with the mouse. You can also place several frontmost windows onto empty grid cells at once, and recall a saved grid layout when you start the grid.
+
+## Major Changes
+
+- Added a dedicated shortcut that starts a move session and opens window selection together. While selecting, you can filter by typing and choose with the mouse
+- Added the ability to place the frontmost windows onto empty grid cells at once. How many to place can be set in Settings or per saved layout
+- Made editing and saving grid layouts easier, and added a setting for which saved layout to use when starting the grid
+- Improved swapping windows on the grid and the feel of selection-related actions
+
 # ZippyTuck v1.0.7 2026-10-09
 
 ZippyTuck v1.0.7 makes it easier to control which saved window is used when the same app has several saved positions.
