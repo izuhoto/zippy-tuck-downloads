@@ -1,3 +1,12 @@
+# ZippyTuck v1.0.9 2026-12-01
+
+ZippyTuck v1.0.9 lets you finish with the current window arrangement in one step, even mid-operation.
+You no longer need to think about how many times to press Enter to leave.
+
+## Major Changes
+
+- Added `⌘↩` to leave ZippyTuck immediately while keeping the window positions and sizes you see on screen (unfinished window picking or layout editing is discarded)
+
 # ZippyTuck v1.0.8 2026-11-30
 
 ZippyTuck v1.0.8 makes choosing windows and arranging them on the grid much easier.
